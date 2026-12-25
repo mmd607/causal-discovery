@@ -1,4 +1,13 @@
+<p align="center"><img src="docs/banner.svg" width="100%" alt="Causal discovery"></p>
+
 # Causal discovery: recovering cause-and-effect graphs, scored against known ones
+
+[![tests](https://github.com/mmd607/causal-discovery/actions/workflows/tests.yml/badge.svg)](https://github.com/mmd607/causal-discovery/actions/workflows/tests.yml)
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![NumPy / SciPy](https://img.shields.io/badge/NumPy%20%2F%20SciPy-013243?logo=numpy&logoColor=white)
+![Licence](https://img.shields.io/badge/licence-MIT-2f7a54)
+
+[What is implemented](#what-is-implemented) · [Results](#results-docsresultsjson) · [Honest caveats](#honest-caveats) · [Run it](#run-it)
 
 PC, greedy search, exact search, NOTEARS and DirectLiNGAM from scratch in NumPy/SciPy, run on data from
 graphs that are known. The questions: what can the data identify, does the search or the score fail, and
